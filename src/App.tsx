@@ -432,7 +432,7 @@ export default function App() {
           <div className="flex flex-1 flex-col lg:flex-row overflow-hidden">
             
             {/* Sidebar Navigation - Tablet/Desktop */}
-            <aside className="hidden lg:flex w-64 bg-white border-r border-[#0A3D62]/10 flex-col justify-between p-6 shrink-0 relative z-20">
+            <aside className="hidden lg:flex w-64 bg-white border-r border-[#0A3D62]/10 flex-col justify-between p-6 shrink-0 sticky top-16 h-[calc(100vh-4rem)] z-20 overflow-y-auto scrollbar-none">
               <div className="space-y-2">
                 <p className="text-[10px] font-extrabold uppercase text-[#3D5568] tracking-widest px-3 mb-3">
                   Pond Operator Menu
@@ -536,7 +536,7 @@ export default function App() {
             </aside>
 
             {/* Main scrollable body */}
-            <main className="flex-1 p-4 md:p-8 overflow-y-auto relative z-10">
+            <main className="flex-1 p-4 md:p-8 pb-24 lg:pb-8 overflow-y-auto relative z-10">
 
               {/* 3. DASHBOARD HOME (Bento Grid) */}
               {currentScreen === "dashboard" && (
@@ -1309,7 +1309,7 @@ export default function App() {
           </div>
 
           {/* Bottom navigation bar for touch zone on MOBILE BREAKPOINT ONLY */}
-          <nav className="lg:hidden h-16 bg-white border-t border-gray-200 flex justify-around items-center shrink-0 sticky bottom-0 z-40 px-2 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+          <nav className="lg:hidden h-16 bg-white border-t border-gray-200 flex justify-around items-center shrink-0 fixed bottom-0 left-0 right-0 z-40 px-2 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
             <button
               onClick={() => setCurrentScreen("dashboard")}
               className={`flex flex-col items-center justify-center flex-1 h-full font-bold ${
