@@ -1,0 +1,6 @@
+{
+  "name": "OptiFeed",
+  "description": "Remote automated feeding controller and biomass logger for African Catfish farms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
